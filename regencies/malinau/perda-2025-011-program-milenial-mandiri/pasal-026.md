@@ -1,0 +1,3 @@
+# Pasal 26
+Pada saat Peraturan Daerah ini berlaku, Peraturan Bupati Nomor 25 Tahun 2021 tentang Milenial Mandiri (Berita Daerah Kabupaten Malinau Tahun 2021 Nomor 25) dicabut dan dinyatakan tidak berlaku.
+Pasal 27......................
