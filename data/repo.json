@@ -1,0 +1,18 @@
+{
+ "country": "ID-KU",
+ "name": "North Kalimantan (Indonesia)",
+ "tz": "Asia/Makassar",
+ "future_branch": "future",
+ "publisher": "JDIH kabupaten and kota of Provinsi Kalimantan Utara",
+ "history": "as-enacted",
+ "units": [
+  {
+   "id": "malinau",
+   "folder": "regencies/malinau",
+   "name": "Kabupaten Malinau",
+   "code": "ID-KU-MALINAU",
+   "source": "jdih.malinau.go.id",
+   "official_code": "65.02"
+  }
+ ]
+}
