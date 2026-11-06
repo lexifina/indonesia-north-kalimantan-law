@@ -1,0 +1,17 @@
+{
+ "parts": {
+  "40-malinau.json": {
+   "acts": [
+    "regencies/malinau/perda-2024-002-penguatan-dan-pemajuan-kebudayaan",
+    "regencies/malinau/perda-2024-004-penyelenggaraan-ketenagakerjaan",
+    "regencies/malinau/perda-2024-012-pemberian-insentif-dan-atau-kemudahan-investasi-kepada-masyarakat-dan",
+    "regencies/malinau/perda-2025-004-tata-cara-penyelenggaraan-cadangan-pangan-pemerintah-daerah",
+    "regencies/malinau/perda-2025-010-kesehatan-ibu-dan-anak",
+    "regencies/malinau/perda-2025-011-program-milenial-mandiri",
+    "regencies/malinau/perda-2025-013-penyelenggaraan-penanaman-modal"
+   ],
+   "sha256": "34f7a201f34c012833674988b2bee1a1e52807f78d1b2f65c32c6ebfd165f212"
+  }
+ },
+ "schema": 1
+}

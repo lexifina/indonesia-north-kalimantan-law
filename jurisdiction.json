@@ -1,0 +1,8 @@
+{
+  "path": "id-ku",
+  "code": "ID-KU",
+  "name": "North Kalimantan (Indonesia)",
+  "level": "province",
+  "repo": "https://github.com/lexifina/indonesia-north-kalimantan-law",
+  "build": "built: Peraturan Daerah (Perda) of the kabupaten and kota of Provinsi Kalimantan Utara, as enacted, Indonesian text, each unit from its own JDIH website (regencies/<unit>, cities/<unit>)"
+}
