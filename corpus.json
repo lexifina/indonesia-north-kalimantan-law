@@ -1,0 +1,21 @@
+{
+ "corpus": "id/north-kalimantan/regional/acts",
+ "path": "indonesia/north-kalimantan/regional/acts",
+ "acts": 7,
+ "future_branch": "future",
+ "publisher": "JDIH kabupaten and kota of Provinsi Kalimantan Utara",
+ "name": "North Kalimantan (Indonesia)",
+ "code": "ID-KU",
+ "language": "id",
+ "coverage": "7 acts, 7 dated versions from 2024-03-19 to 2025-12-31; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2024-03-19",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: JDIH kabupaten and kota of Provinsi Kalimantan Utara.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
+ }
+}
